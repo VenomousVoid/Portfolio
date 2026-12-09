@@ -2,7 +2,7 @@
 
 An interactive developer portfolio where a living black symbiote liquid reacts to the cursor.
 
-Live demo: [VenemousVoid](https://venomous-void.pages.dev)
+Live demo: [VenemousVoid](https://venomousvoid.pages.dev)
 
 Tech stack: React, Vite, TypeScript, Tailwind CSS, Three.js, GSAP.
 
