@@ -2,7 +2,7 @@
 
 An interactive developer portfolio where a living black symbiote liquid reacts to the cursor.
 
-Live demo: TODO: add deployed URL
+Live demo: [VenemousVoid](https://venomous-void.vercel.app)
 
 Tech stack: React, Vite, TypeScript, Tailwind CSS, Three.js, GSAP.
 
