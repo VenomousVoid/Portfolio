@@ -31,7 +31,7 @@ export function TechnicalArsenalSection() {
           >
             <div className="flex items-start justify-between gap-4 pb-4 border-b border-white/[0.08]">
               <div>
-                <span className="font-mono-code text-2xl sm:text-[28px] font-medium text-[#8e96a3] tabular-nums leading-none block">
+                <span className="font-mono-code text-2xl sm:text-[28px] font-medium text-[var(--void-accent-muted)] tabular-nums leading-none block">
                   {String(idx + 1).padStart(2, '0')}
                 </span>
                 <h3 className="mt-2.5 font-display text-lg sm:text-xl font-semibold tracking-tight text-[#f1f3f5]">
@@ -79,7 +79,7 @@ export function TechnicalArsenalSection() {
                     <span className="marquee-outline font-display text-2xl sm:text-4xl font-semibold uppercase tracking-wider whitespace-nowrap">
                       {tech}
                     </span>
-                    <span className="font-mono-code text-sm text-white/20" aria-hidden="true">
+                    <span className="arsenal-marquee-separator font-mono-code text-sm" aria-hidden="true">
                       /
                     </span>
                   </span>

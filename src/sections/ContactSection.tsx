@@ -106,11 +106,11 @@ export function ContactSection() {
                 href={row.href}
                 target={row.external ? '_blank' : undefined}
                 rel={row.external ? 'noopener noreferrer' : undefined}
-                className="group flex items-center justify-between gap-4 min-h-[52px] py-3 px-2 -mx-2 rounded-lg hover:bg-white/[0.025] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#7CFF3A]"
+                className="group flex items-center justify-between gap-4 min-h-[52px] py-3 px-2 -mx-2 rounded-lg hover:bg-white/[0.025] focus-visible:bg-white/[0.025] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#7CFF3A]"
               >
                 <div className="flex items-center gap-4 min-w-0">
                   <Icon
-                    className="w-4 h-4 sm:w-5 sm:h-5 text-[#8e96a3] group-hover:text-[#7CFF3A] shrink-0 transition-colors duration-200"
+                    className="contact-row-icon w-4 h-4 sm:w-5 sm:h-5 text-[var(--void-accent-muted)] group-hover:text-[#7CFF3A] group-focus-visible:text-[#7CFF3A] shrink-0 transition-colors duration-200"
                     aria-hidden="true"
                   />
                   <span className="font-display text-sm sm:text-base font-medium text-[#f1f3f5] w-24 sm:w-32 shrink-0">
@@ -122,7 +122,7 @@ export function ContactSection() {
                 </div>
 
                 <ArrowUpRight
-                  className="w-4 h-4 sm:w-5 sm:h-5 text-[#767d89] group-hover:text-[#7CFF3A] shrink-0 transition-all duration-200 group-hover:translate-x-1 group-hover:-translate-y-1"
+                  className="contact-row-arrow w-4 h-4 sm:w-5 sm:h-5 text-[#767d89] group-hover:text-[#7CFF3A] group-focus-visible:text-[#7CFF3A] shrink-0 transition-all duration-200 group-hover:translate-x-1 group-hover:-translate-y-1 group-focus-visible:translate-x-1 group-focus-visible:-translate-y-1"
                   aria-hidden="true"
                 />
               </a>

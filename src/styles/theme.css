@@ -2,6 +2,7 @@
   --void-surface: rgba(10, 10, 11, 0.86);
   --void-border: rgba(255, 255, 255, 0.1);
   --void-border-hover: rgba(255, 255, 255, 0.24);
+  --void-accent-muted: #8fb879;
 }
 
 html {
@@ -39,6 +40,18 @@ html {
 
 .void-panel-interactive:hover {
   border-color: var(--void-border-hover);
+}
+
+.about-timeline-thread {
+  background-color: rgba(143, 184, 121, 0.22);
+}
+
+.about-timeline-marker {
+  border-color: var(--void-accent-muted);
+}
+
+.arsenal-marquee-separator {
+  color: rgba(143, 184, 121, 0.4);
 }
 
 /* GSAP-driven roll-up wrapper */
@@ -122,6 +135,79 @@ html {
   animation-play-state: paused;
 }
 
+.project-pipeline-node {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-width: 0;
+  min-height: 32px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  background: #0b0b0c;
+  padding: 3px 5px;
+  color: #b8bec9;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: 11px;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.project-pipeline-nodes {
+  top: 40px;
+  right: 0;
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+}
+
+.project-pipeline-return {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0b0b0c;
+  padding: 0 5px;
+  color: var(--void-accent-muted);
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: 9px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.project-pipeline-connectors-wide {
+  display: block;
+}
+
+.project-pipeline-connectors-narrow {
+  display: none;
+}
+
+@media (max-width: 560px) {
+  .project-pipeline-nodes {
+    top: 12px;
+    bottom: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    column-gap: 18px;
+    row-gap: 6px;
+  }
+
+  .project-pipeline-node {
+    min-height: 28px;
+    font-size: 10px;
+  }
+
+  .project-pipeline-connectors-wide {
+    display: none;
+  }
+
+  .project-pipeline-connectors-narrow {
+    display: block;
+  }
+}
+
 @keyframes blinkCursor {
   0%,
   49% {
@@ -155,4 +241,15 @@ html {
   .mono-cursor-blink {
     animation: none !important;
   }
+
+  .hero-cta-arrow,
+  .contact-row-arrow {
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .contact-row-icon {
+    transition: none !important;
+  }
+
 }

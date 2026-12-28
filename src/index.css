@@ -16,10 +16,34 @@
     -webkit-font-smoothing: antialiased;
   }
 
+  html {
+    scrollbar-color: #55585f #0b0b0c;
+    scrollbar-width: thin;
+  }
+
   #root {
     width: 100%;
     min-height: 100vh;
   }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0b0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b4e55;
+  border: 2px solid #0b0b0c;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #686c73;
 }
 
 .fluid-slider {

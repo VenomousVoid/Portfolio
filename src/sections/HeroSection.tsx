@@ -94,25 +94,25 @@ export function HeroSection({ onLayoutChange }: HeroSectionProps) {
           ref={textBlockRef}
           data-fluid-avoid
           data-fluid-avoid-pad="24"
-          className="js-hero-reveal w-full"
+          className="w-full"
         >
-          <p className="font-mono-code text-xs sm:text-sm font-medium tracking-wider text-[#a1a8b3] mb-5">
+          <p className="js-hero-kicker font-mono-code text-xs sm:text-sm font-medium tracking-wider text-[#7CFF3A] mb-5">
             {PROFILE.name}
           </p>
 
           <h1
             id="hero-heading"
-            className="font-display text-[clamp(2.25rem,3.9vw,3.9rem)] font-semibold tracking-[-0.025em] leading-[1.02] [text-wrap:balance] text-[#f1f3f5]"
+            className="js-hero-ink-reveal font-display text-[clamp(2.25rem,3.9vw,3.9rem)] font-semibold tracking-[-0.025em] leading-[1.02] [text-wrap:balance] text-[#f1f3f5]"
           >
             <span className="lg:block">Deep in the Venomous Void</span>{' '}
             <span className="lg:block">of Software Engineering.</span>
           </h1>
 
-          <p className="mt-6 text-[15px] sm:text-[17px] text-[#a1a8b3] leading-relaxed max-w-[46ch]">
+          <p className="js-hero-reveal mt-6 text-[15px] sm:text-[17px] text-[#a1a8b3] leading-relaxed max-w-[46ch]">
             {PROFILE.supportingLine}
           </p>
 
-          <div className="mt-9">
+          <div className="js-hero-reveal mt-9">
             <a
               href="#projects"
               onClick={handleExploreClick}
@@ -120,7 +120,7 @@ export function HeroSection({ onLayoutChange }: HeroSectionProps) {
             >
               <RollUpText>Explore My Work</RollUpText>
               <ArrowDown
-                className="w-4 h-4 transition-transform duration-200 group-hover:translate-y-0.5"
+                className="hero-cta-arrow w-4 h-4 transition-transform duration-200 group-hover:translate-y-1 group-focus-visible:translate-y-1 group-active:translate-y-0.5"
                 aria-hidden="true"
               />
             </a>

@@ -2,12 +2,24 @@ export interface ProjectItem {
   id: string;
   title: string;
   summary: string;
+  pipeline: ProjectPipelineData;
   tech: string[];
   whatItDoes: string[];
   howItsBuilt: string[];
   githubUrl: string;
   liveUrl: string;
 }
+
+export type ProjectPipelineData =
+  | {
+      kind: 'loop';
+      steps: readonly [string, string, string, string];
+      returnLabel: string;
+    }
+  | {
+      kind: 'linear';
+      steps: readonly [string, string, string, string];
+    };
 
 export const PROJECT_SECTION_LABELS = {
   whatItDoes: 'What it does',
@@ -25,6 +37,16 @@ export const PROJECTS: ProjectItem[] = [
     id: 'ai-code-reviewer',
     title: 'AI Code Reviewer',
     summary: 'A GitHub App I built and deployed.',
+    pipeline: {
+      kind: 'loop',
+      steps: [
+        'Pull Request',
+        'Code Context',
+        'Job Queue',
+        'Gemini Review',
+      ],
+      returnLabel: 'validated comments',
+    },
     tech: ['React', 'TypeScript', 'Express.js', 'PostgreSQL', 'Prisma', 'Gemini API'],
     whatItDoes: [
       'Reviews TypeScript and JavaScript pull requests with Google Gemini.',
@@ -43,6 +65,15 @@ export const PROJECTS: ProjectItem[] = [
     id: 'resume-ai',
     title: 'ResumeAI',
     summary: 'An AI-powered resume analyzer I built and deployed.',
+    pipeline: {
+      kind: 'linear',
+      steps: [
+        'PDF Upload',
+        'Parse & Validate',
+        'Gemini',
+        'ATS Report',
+      ],
+    },
     tech: ['React', 'Node.js', 'Express.js', 'Tailwind CSS', 'Gemini API'],
     whatItDoes: [
       'Analyzes PDF resumes to generate 0–100 ATS compatibility scores, formatting feedback, keyword recommendations and missing-skill insights.',

@@ -34,10 +34,10 @@ export function CompetitiveSection() {
               </div>
 
               <div className="mt-6">
-                <p className="text-xs sm:text-sm font-medium text-[#8e96a3]">
+                <p className="text-xs sm:text-sm font-medium text-[var(--void-accent-muted)]">
                   {item.ratingLabel}
                 </p>
-                <p className="mt-1.5 font-display text-4xl sm:text-[42px] font-semibold tracking-tight text-[#f1f3f5] tabular-nums">
+                <p className="mt-1.5 font-display text-[clamp(3rem,6vw,4.25rem)] leading-none font-semibold tracking-tight text-[#f1f3f5] tabular-nums">
                   {item.ratingValue}
                 </p>
                 {item.extraStat && (

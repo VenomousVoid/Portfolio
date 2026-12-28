@@ -1,5 +1,6 @@
 import { ArrowUpRight, Github } from 'lucide-react';
 import { RollUpText } from '../components/RollUpText';
+import { ProjectPipeline } from '../components/ProjectPipeline';
 import { SectionHeading } from '../components/SectionHeading';
 import {
   PROJECTS,
@@ -21,14 +22,14 @@ export function ProjectsSection() {
           <article
             key={project.id}
             data-fluid-avoid
-            className="js-reveal-card void-panel-interactive rounded-2xl p-5 md:p-7 lg:p-9 flex flex-col justify-between gap-6 md:gap-7"
+            className="void-panel-interactive rounded-2xl p-5 md:p-7 lg:p-9 flex flex-col justify-between gap-6 md:gap-7"
           >
             <div>
               <h3 className="font-display text-2xl sm:text-[26px] font-semibold tracking-tight text-[#f1f3f5]">
                 {project.title}
               </h3>
 
-              <p className="mt-2.5 text-sm sm:text-[15px] text-[#9ca3af] leading-relaxed">
+              <p className="mt-2.5 text-base sm:text-lg text-[#b8bec9] leading-relaxed">
                 {project.summary}
               </p>
 
@@ -54,6 +55,7 @@ export function ProjectsSection() {
                   <h4 className="font-mono-code text-xs font-medium tracking-wide text-[#8e96a3]">
                     {PROJECT_SECTION_LABELS.howItsBuilt}
                   </h4>
+                  <ProjectPipeline id={project.id} pipeline={project.pipeline} />
                   <ul className="mt-2 space-y-2 text-sm sm:text-[15px] text-[#a1a8b3]">
                     {project.howItsBuilt.map((item) => (
                       <li key={item} className="flex items-start gap-2.5">

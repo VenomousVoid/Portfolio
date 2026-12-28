@@ -44,12 +44,12 @@ export function AboutSection() {
                   {!isLast && (
                     <span
                       aria-hidden="true"
-                      className="absolute left-[5px] top-[17px] bottom-[-6px] w-px bg-white/[0.14]"
+                      className="js-timeline-thread about-timeline-thread absolute left-[5px] top-[17px] bottom-[-6px] w-px origin-top"
                     />
                   )}
                   <span
                     aria-hidden="true"
-                    className="absolute left-0 top-[2.5px] md:top-1 h-[11px] w-[11px] rounded-[2px] border border-white/25 bg-[#0a0a0b]"
+                    className="about-timeline-marker absolute left-0 top-[2.5px] md:top-1 h-[11px] w-[11px] rounded-[2px] border bg-[#0a0a0b]"
                   />
                   <div className="flex items-baseline gap-2.5">
                     <span className="font-mono-code text-xs sm:text-sm font-medium text-[#8e96a3] tabular-nums">
