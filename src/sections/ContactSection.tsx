@@ -20,7 +20,7 @@ interface ContactRowItem {
   external: boolean;
 }
 
-const CONTACT_ROWS: ContactRowItem[] = [
+const PRIMARY_CONTACT_ROWS: ContactRowItem[] = [
   {
     label: 'GitHub',
     value: 'github.com/VenomousVoid',
@@ -49,26 +49,23 @@ const CONTACT_ROWS: ContactRowItem[] = [
     icon: Download,
     external: true,
   },
+];
+
+const CODING_PROFILE_ROWS: Array<Pick<ContactRowItem, 'label' | 'href' | 'icon'>> = [
   {
     label: 'LeetCode',
-    value: 'leetcode.com/u/VenomExe',
     href: 'https://leetcode.com/u/VenomExe/',
     icon: Code2,
-    external: true,
   },
   {
     label: 'Codeforces',
-    value: 'codeforces.com/profile/Aryan_3141',
     href: 'https://codeforces.com/profile/Aryan_3141',
     icon: Terminal,
-    external: true,
   },
   {
     label: 'CodeChef',
-    value: 'codechef.com/users/aryan_mehta',
     href: 'https://www.codechef.com/users/aryan_mehta',
     icon: Trophy,
-    external: true,
   },
 ];
 
@@ -77,9 +74,9 @@ export function ContactSection() {
     <footer
       id="contact"
       aria-labelledby="contact-heading"
-      className="void-section relative z-10 w-full min-h-[100svh] flex flex-col bg-[rgba(10,10,11,0.94)] backdrop-blur-md border-t border-white/[0.1]"
+      className="void-section relative z-10 w-full min-h-0 md:min-h-[100svh] flex flex-col bg-[rgba(10,10,11,0.94)] backdrop-blur-md border-t border-white/[0.1]"
     >
-      <div className="flex-1 flex flex-col justify-center mx-auto w-full max-w-[1360px] px-5 sm:px-8 pt-24 pb-10">
+      <div className="flex-1 flex flex-col justify-center mx-auto w-full max-w-[1360px] px-5 sm:px-8 pt-16 pb-8 md:pt-24 md:pb-10">
         <div data-fluid-avoid className="pb-8">
           <div className="flex items-baseline gap-4">
             <span className="font-mono-code text-sm sm:text-base font-medium text-[#7CFF3A] tabular-nums shrink-0">
@@ -101,7 +98,7 @@ export function ContactSection() {
           data-fluid-avoid
           className="border-y border-white/[0.08] divide-y divide-white/[0.08]"
         >
-          {CONTACT_ROWS.map((row) => {
+          {PRIMARY_CONTACT_ROWS.map((row) => {
             const Icon = row.icon;
             return (
               <a
@@ -119,7 +116,7 @@ export function ContactSection() {
                   <span className="font-display text-sm sm:text-base font-medium text-[#f1f3f5] w-24 sm:w-32 shrink-0">
                     <RollUpText>{row.label}</RollUpText>
                   </span>
-                  <span className="font-mono-code text-xs sm:text-sm text-[#9ca3af] group-hover:text-[#e4e6eb] truncate transition-colors duration-200">
+                  <span className="min-w-0 font-mono-code text-xs sm:text-sm text-[#9ca3af] group-hover:text-[#e4e6eb] whitespace-normal [overflow-wrap:anywhere] transition-colors duration-200">
                     {row.value}
                   </span>
                 </div>
@@ -132,6 +129,30 @@ export function ContactSection() {
             );
           })}
         </div>
+
+        <nav
+          aria-label="Competitive programming profiles"
+          data-fluid-avoid
+          className="grid grid-cols-3 gap-1 pt-4 sm:gap-3"
+        >
+          {CODING_PROFILE_ROWS.map((row) => {
+            const Icon = row.icon;
+            return (
+              <a
+                key={row.label}
+                href={row.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex min-h-11 items-center justify-center gap-0 rounded-lg border border-white/[0.08] px-1 py-2 text-[11px] text-[#a1a8b3] transition-colors hover:border-white/20 hover:text-[#7CFF3A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7CFF3A] sm:gap-2 sm:px-2 sm:text-sm"
+              >
+                <Icon className="hidden h-4 w-4 shrink-0 sm:block" aria-hidden="true" />
+                <span className="min-w-0 whitespace-nowrap text-center">
+                  <RollUpText>{row.label}</RollUpText>
+                </span>
+              </a>
+            );
+          })}
+        </nav>
       </div>
 
       <div className="w-full border-t border-white/[0.08]">

@@ -8,7 +8,7 @@ export function CompetitiveSection() {
     <section
       id="competitive"
       aria-labelledby="competitive-heading"
-      className="void-section min-h-[100svh] flex flex-col justify-center py-24 sm:py-28 lg:py-32"
+      className="void-section min-h-0 md:min-h-[100svh] flex flex-col justify-center py-12 md:py-16 lg:py-32"
     >
       <SectionHeading
         id="competitive-heading"
@@ -16,19 +16,19 @@ export function CompetitiveSection() {
         title="Competitive Programming"
       />
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6 items-stretch">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5 lg:gap-6 items-stretch">
         {COMPETITIVE_PROFILES.map((item) => (
           <div
             key={item.id}
             data-fluid-avoid
-            className="js-reveal-card void-panel-interactive rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-7"
+            className="js-reveal-card void-panel-interactive rounded-2xl p-5 md:p-6 lg:p-8 flex flex-col justify-between gap-5 md:gap-7"
           >
             <div>
               <div className="flex items-baseline justify-between gap-3 pb-4 border-b border-white/[0.08]">
                 <h3 className="font-display text-xl sm:text-2xl font-semibold tracking-tight text-[#f1f3f5]">
                   {item.platform}
                 </h3>
-                <span className="font-mono-code text-xs sm:text-sm font-medium text-[#7CFF3A]">
+                <span className="font-mono-code text-xs sm:text-sm font-medium text-[#a1a8b3]">
                   {item.rank}
                 </span>
               </div>

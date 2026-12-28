@@ -117,7 +117,7 @@ export function Navbar() {
                   aria-current={isActive ? 'location' : undefined}
                   className={`group relative py-1 whitespace-nowrap shrink-0 transition-colors duration-200 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-px after:bg-[#7CFF3A] after:origin-left after:transition-transform after:duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7CFF3A] rounded ${
                     isActive
-                      ? 'text-[#f1f3f5] after:scale-x-100'
+                      ? 'text-[#7CFF3A] after:scale-x-100'
                       : 'text-[#8e96a3] hover:text-[#f1f3f5] after:scale-x-0 hover:after:scale-x-100'
                   }`}
                 >
@@ -171,7 +171,7 @@ export function Navbar() {
                   aria-current={isActive ? 'location' : undefined}
                   className={`flex items-center justify-between min-h-[44px] px-2 rounded-lg text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7CFF3A] ${
                     isActive
-                      ? 'text-[#f1f3f5] bg-white/[0.04]'
+                      ? 'text-[#7CFF3A] bg-white/[0.04]'
                       : 'text-[#9ca3af] hover:text-[#f1f3f5] hover:bg-white/[0.03]'
                   }`}
                 >
@@ -188,7 +188,7 @@ export function Navbar() {
               href={PROFILE.resumeUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="sm:hidden flex items-center gap-2 min-h-[44px] px-2 rounded-lg text-sm font-medium text-[#7CFF3A] hover:bg-white/[0.04] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7CFF3A]"
+              className="sm:hidden flex items-center gap-2 min-h-[44px] px-2 rounded-lg text-sm font-medium text-[#a1a8b3] hover:text-[#7CFF3A] hover:bg-white/[0.04] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#7CFF3A]"
             >
               <Download className="w-4 h-4" aria-hidden="true" />
               <span>Resume</span>

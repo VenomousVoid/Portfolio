@@ -19,11 +19,11 @@ html {
 }
 
 .font-display {
-  font-family: 'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 .font-mono-code {
-  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
 }
 
 .void-panel {
@@ -100,7 +100,7 @@ html {
 /* Outlined marquee text + animations */
 .marquee-outline {
   color: transparent;
-  -webkit-text-stroke: 1px rgba(241, 243, 245, 0.22);
+  -webkit-text-stroke: 1px rgba(241, 243, 245, 0.16);
 }
 
 @keyframes marqueeScrollLeft {
@@ -112,29 +112,13 @@ html {
   }
 }
 
-@keyframes marqueeScrollRight {
-  0% {
-    transform: translate3d(-50%, 0, 0);
-  }
-  100% {
-    transform: translate3d(0, 0, 0);
-  }
-}
-
 .marquee-track-left {
   display: flex;
   width: max-content;
-  animation: marqueeScrollLeft 42s linear infinite;
+  animation: marqueeScrollLeft 72s linear infinite;
 }
 
-.marquee-track-right {
-  display: flex;
-  width: max-content;
-  animation: marqueeScrollRight 46s linear infinite;
-}
-
-.marquee-row:hover .marquee-track-left,
-.marquee-row:hover .marquee-track-right {
+.marquee-row:hover .marquee-track-left {
   animation-play-state: paused;
 }
 
@@ -163,8 +147,7 @@ html {
     display: none;
   }
 
-  .marquee-track-left,
-  .marquee-track-right {
+  .marquee-track-left {
     animation: none !important;
     transform: none !important;
   }

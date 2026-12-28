@@ -84,11 +84,11 @@ export function HeroSection({ onLayoutChange }: HeroSectionProps) {
     <section
       id="hero"
       aria-labelledby="hero-heading"
-      className="void-section min-h-[100svh] flex items-center pt-20 pb-10 sm:pt-24 sm:pb-12"
+      className="void-section min-h-0 md:min-h-[100svh] flex items-center pt-16 pb-8 sm:pt-20 sm:pb-10 lg:pt-24 lg:pb-12"
     >
       <div
         ref={gridRef}
-        className="w-full grid grid-cols-1 lg:grid-cols-[minmax(0,59fr)_minmax(0,41fr)] items-center gap-10 lg:gap-12"
+        className="w-full grid grid-cols-1 lg:grid-cols-[minmax(0,59fr)_minmax(0,41fr)] items-center gap-6 md:gap-8 lg:gap-12"
       >
         <div
           ref={textBlockRef}
@@ -96,13 +96,13 @@ export function HeroSection({ onLayoutChange }: HeroSectionProps) {
           data-fluid-avoid-pad="24"
           className="js-hero-reveal w-full"
         >
-          <p className="font-mono-code text-xs sm:text-sm font-medium tracking-wider text-[#7CFF3A] mb-5">
+          <p className="font-mono-code text-xs sm:text-sm font-medium tracking-wider text-[#a1a8b3] mb-5">
             {PROFILE.name}
           </p>
 
           <h1
             id="hero-heading"
-            className="font-display text-[clamp(2.25rem,3.9vw,3.9rem)] font-semibold tracking-tight leading-[1.05] text-[#f1f3f5]"
+            className="font-display text-[clamp(2.25rem,3.9vw,3.9rem)] font-semibold tracking-[-0.025em] leading-[1.02] [text-wrap:balance] text-[#f1f3f5]"
           >
             <span className="lg:block">Deep in the Venomous Void</span>{' '}
             <span className="lg:block">of Software Engineering.</span>
@@ -127,13 +127,13 @@ export function HeroSection({ onLayoutChange }: HeroSectionProps) {
           </div>
         </div>
 
-        <div ref={rightColRef} className="w-full flex lg:justify-end">
+        <div ref={rightColRef} className="w-full flex justify-center lg:justify-end">
           <div
             data-fluid-avoid
             data-fluid-avoid-pad="24"
             onMouseEnter={handleAvatarEnter}
             onMouseLeave={handleAvatarLeave}
-            className="js-hero-reveal relative w-full aspect-square lg:w-[var(--hero-avatar-size,480px)] lg:h-[var(--hero-avatar-size,480px)] rounded-2xl border border-white/[0.1] bg-[#0a0a0b] overflow-hidden shrink-0"
+            className="js-hero-reveal relative h-[140px] w-[140px] lg:w-[var(--hero-avatar-size,480px)] lg:h-[var(--hero-avatar-size,480px)] rounded-2xl border border-white/[0.1] bg-[#0a0a0b] overflow-hidden shrink-0"
           >
             {!imgFailed ? (
               <img

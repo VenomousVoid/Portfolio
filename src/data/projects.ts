@@ -1,21 +1,36 @@
 export interface ProjectItem {
   id: string;
   title: string;
+  summary: string;
   tech: string[];
-  description: string;
-  highlights: string[];
+  whatItDoes: string[];
+  howItsBuilt: string[];
   githubUrl: string;
   liveUrl: string;
 }
+
+export const PROJECT_SECTION_LABELS = {
+  whatItDoes: 'What it does',
+  howItsBuilt: "How it's built",
+};
+
+export const PROJECTS_FOOTER = {
+  linkLabel: 'More projects on GitHub',
+  note: 'New work lands here first.',
+  url: 'https://github.com/VenomousVoid',
+};
 
 export const PROJECTS: ProjectItem[] = [
   {
     id: 'ai-code-reviewer',
     title: 'AI Code Reviewer',
+    summary: 'A GitHub App I built and deployed.',
     tech: ['React', 'TypeScript', 'Express.js', 'PostgreSQL', 'Prisma', 'Gemini API'],
-    description:
-      'A GitHub App that reviews TypeScript and JavaScript pull requests with Google Gemini and publishes validated, actionable review comments.',
-    highlights: [
+    whatItDoes: [
+      'Reviews TypeScript and JavaScript pull requests with Google Gemini.',
+      'Publishes validated, actionable review comments.',
+    ],
+    howItsBuilt: [
       'GitHub App authentication, webhook handling and repository integration',
       'AST- and diff-based code-context extraction with ts-morph and parse-diff',
       'PostgreSQL-backed job queue',
@@ -27,10 +42,12 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'resume-ai',
     title: 'ResumeAI',
+    summary: 'An AI-powered resume analyzer I built and deployed.',
     tech: ['React', 'Node.js', 'Express.js', 'Tailwind CSS', 'Gemini API'],
-    description:
-      'An AI-powered resume analyzer that generates 0–100 ATS compatibility scores, formatting feedback, keyword recommendations and missing-skill insights from PDF resumes.',
-    highlights: [
+    whatItDoes: [
+      'Analyzes PDF resumes to generate 0–100 ATS compatibility scores, formatting feedback, keyword recommendations and missing-skill insights.',
+    ],
+    howItsBuilt: [
       'PDF ingestion with Multer and unpdf (in-memory, validated, size-limited)',
       'Structured Gemini prompts with JSON response handling',
       'Express rate limiting and server-side request validation',

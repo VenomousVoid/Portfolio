@@ -74,7 +74,7 @@ export function DebugControls({
           className="flex items-center gap-2 text-xs font-semibold tracking-wide text-[#e4e6eb] hover:text-white transition-colors whitespace-nowrap focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#7CFF3A] rounded"
           aria-expanded={isOpen}
         >
-          <SlidersHorizontal className="w-3.5 h-3.5 text-[#7CFF3A]" aria-hidden="true" />
+          <SlidersHorizontal className="w-3.5 h-3.5 text-[#a1a8b3]" aria-hidden="true" />
           <span>Graph Controls</span>
           {isOpen ? (
             <ChevronDown className="w-3.5 h-3.5 text-[#8a919e]" aria-hidden="true" />

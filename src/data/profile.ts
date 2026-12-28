@@ -17,6 +17,8 @@ export interface ProfileData {
   email: string;
   about: {
     intro: string;
+    focusLabel: string;
+    focus: string;
     timeline: TimelineStep[];
   };
   contact: {
@@ -40,6 +42,9 @@ export const PROFILE: ProfileData = {
   email: 'mehtaaryan3141@gmail.com',
   about: {
     intro: "I'm Aryan Mehta.",
+    focusLabel: 'Focus',
+    focus:
+      'DSA and competitive programming · Full-stack web development · Learning agentic and generative AI.',
     timeline: [
       {
         index: '01',
